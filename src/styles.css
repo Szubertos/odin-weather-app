@@ -1,3 +1,24 @@
 body {
     background-color: rgb(51, 51, 51);
 }
+.conditionLabel {
+    font-weight: bold;
+    font-size: 24px;
+    color: white;
+}
+
+.condition {
+    color: lightgray;
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.cell {
+    display: flex;
+    flex-direction: column;
+}
