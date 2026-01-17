@@ -7,6 +7,19 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="header">
+        <input id="city" placeholder="City">
+        <button id="cityBtn">Search</button>
+        <label id="currentCity">Current city:</label>
+        <div class="radio">
+            <label>Celsius</label>
+            <input id="radioCelsius" type="radio" value="metric" name="units" checked="true">
+        </div>
+        <div class="radio">
+            <label>Fahrneheit</label>
+            <input id="radioFahrenheit" type="radio" value="us" name="units">
+        </div>
+    </div>
     <div id="container">
         <div class="cell">
             <label class="conditionLabel">Temp</label>
